@@ -14,8 +14,8 @@ Herramientas, cursos y apps de ciberseguridad de código abierto. Rompemos siste
 
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=flat-square&labelColor=0A0A0A)
 ![License](https://img.shields.io/badge/LICENSE-MIT-00F0FF?style=flat-square&labelColor=0A0A0A)
-![Apps](https://img.shields.io/badge/GHOSTAPPS-101_GRATUITAS-B026FF?style=flat-square&labelColor=0A0A0A)
-![Online](https://img.shields.io/badge/EN_EL_NAVEGADOR-95_APPS-39FF14?style=flat-square&labelColor=0A0A0A)
+![Apps](https://img.shields.io/badge/GHOSTAPPS-102_GRATUITAS-B026FF?style=flat-square&labelColor=0A0A0A)
+![Online](https://img.shields.io/badge/EN_EL_NAVEGADOR-96_APPS-39FF14?style=flat-square&labelColor=0A0A0A)
 ![Stack](https://img.shields.io/badge/STACK-TypeScript_%7C_Python_%7C_React-FF2BD6?style=flat-square&labelColor=0A0A0A)
 
 </div>
@@ -24,7 +24,7 @@ Herramientas, cursos y apps de ciberseguridad de código abierto. Rompemos siste
 
 ## ❯ /labs — gratis y en tu navegador
 
-Sin instalar nada: cada app se abre en GitHub Pages y funciona en el navegador. Todas son de código abierto con licencia MIT.
+Sin instalar nada: cada app se abre en GitHub Pages y funciona en el navegador. Son de código abierto con licencia MIT, salvo que se indique otra cosa.
 
 ### 🌐 Redes y sistemas
 
@@ -84,6 +84,7 @@ Sin instalar nada: cada app se abre en GitHub Pages y funciona en el navegador. 
 | :-- | :-- | :-- |
 | 🧠 **GhostForensics Lab** | Laboratorio forense interactivo: super-timeline, registro, Event Logs, memoria, red/C2, CloudTrail y modo caso con informe pericial. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/GhostForensicsLab/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/GhostForensicsLab) |
 | 🔎 **InspectorKit** | Caja de inspección forense y CTF: tipo real de un archivo, metadatos (EXIF/GPS, PDF, Office), datos ocultos y esteganografía LSB, cadenas e indicadores; hashes con identificador para hashcat/John; codificaciones y cifrados clásicos con ataques sin clave; auditoría de cabeceras HTTP. Nada sale del navegador. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/InspectorKit/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/InspectorKit) |
+| 💬 **GhostPerito** | Examen forense de chats exportados de WhatsApp (ZIP o TXT): 27 comprobaciones de integridad y manipulación, cada una con otra explicación posible; indicadores (enlaces, IBAN, teléfonos, criptomonedas), cotejo de las exportaciones de dos teléfonos e informe verificable con SHA-256. Nada sale del navegador. ES/EN. Todos los derechos reservados. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/GhostPerito/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/GhostPerito) |
 | 📡 **ThreatWatch** | Panel de inteligencia de amenazas con datos reales que se actualizan cada hora: CVE con EPSS, vulnerabilidades explotadas (CISA KEV), certificados y subdominios (crt.sh), URLs de malware, botnets C2, víctimas de ransomware y noticias. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/ThreatWatch/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/ThreatWatch) |
 | 🌍 **GeoSpecter OSINT** | Geolocalización de fotos: metadatos EXIF y, si no hay GPS, análisis visual con IA (con tu propia clave de Gemini, guardada solo en tu navegador). | [`▶ abrir`](https://unfantasmaenelsistema.github.io/ghost-image-locator-web/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/ghost-image-locator-web) |
 | 👻 **Fantasma OSINT** | Investigación OSINT en el navegador a partir de un alias, correo, dominio, IP, teléfono o DNI/NIE: 58 sitios con resultado honesto (encontrado, no existe o a mano), RDAP, certificados, SPF/DMARC, Shodan InternetDB y brechas. Puntuación de identidad que separa a la persona de sus homónimos con tus pistas, grafo, mapa, inspector EXIF/GPS e informes con SHA-256 y STIX 2.1. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/Fantasma-OSINT/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/Fantasma-OSINT) |
