@@ -14,8 +14,8 @@ Herramientas, cursos y apps de ciberseguridad de código abierto. Rompemos siste
 
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=flat-square&labelColor=0A0A0A)
 ![License](https://img.shields.io/badge/LICENSE-MIT-00F0FF?style=flat-square&labelColor=0A0A0A)
-![Apps](https://img.shields.io/badge/GHOSTAPPS-111_GRATUITAS-B026FF?style=flat-square&labelColor=0A0A0A)
-![Online](https://img.shields.io/badge/EN_EL_NAVEGADOR-105_APPS-39FF14?style=flat-square&labelColor=0A0A0A)
+![Apps](https://img.shields.io/badge/GHOSTAPPS-112_GRATUITAS-B026FF?style=flat-square&labelColor=0A0A0A)
+![Online](https://img.shields.io/badge/EN_EL_NAVEGADOR-106_APPS-39FF14?style=flat-square&labelColor=0A0A0A)
 ![Stack](https://img.shields.io/badge/STACK-TypeScript_%7C_Python_%7C_React-FF2BD6?style=flat-square&labelColor=0A0A0A)
 
 </div>
@@ -139,6 +139,7 @@ Sin instalar nada: cada app se abre en GitHub Pages y funciona en el navegador. 
 | 🎯 **GhostPuertos** | Estrategia por casillas: encuentra los 5 activos de la red rival antes de que caigan los tuyos. Contra la CPU o entre dos personas, con Nmap, señuelo, cortafuegos e IDS, y ficha de cada servicio. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/GhostPuertos/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/GhostPuertos) |
 | 🌍 **GhostBrote** | Cooperativo de 2 a 4: frenad botnets, ransomware, gusanos y espionaje en un mapa de 40 ciudades y desarrollad los cuatro parches a tiempo. Con CPU opcional, casos históricos y 20 preguntas. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/GhostBrote/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/GhostBrote) |
 | 🕸️ **GhostMalla** | Estrategia de 2 a 4: despliega la red de tu empresa, firma contratos y protégela de phishing, DDoS, ransomware y apagones. Con CPU de tres niveles y 18 preguntas. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/GhostMalla/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/GhostMalla) |
+| 🃏 **GhostCortafuegos** | Juego de cartas de 2 a 4 con 24 servicios y sus puertos reales: migra lo que va en claro y para cada ataque con su defensa. Con CPU de tres niveles y 16 preguntas. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/GhostCortafuegos/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/GhostCortafuegos) |
 | 🕹️ **CyberAcademy SMR** | Aventura point & click en una oficina de soporte: 6 averías reales (latiguillo suelto, `BOOTMGR is missing`, despliegue silencioso con NSIS, proceso colgado, IP duplicada y un usuario que ha perdido su informe) que se diagnostican en una consola CMD/WinRE que responde como Windows. Rack con tester EIA/TIA-568B, teoría y test por misión del IFCT0209, insignias, expediente imprimible y versión offline en un solo HTML. | [`▶ jugar`](https://unfantasmaenelsistema.github.io/CyberAcademySMR/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/CyberAcademySMR) |
 | 🎭 **Fsociety CTF** | CTF narrativo en el navegador: seis fases de intrusión encadenadas (SQLi, FTP y SMB, clonado RFID, fuerza bruta SSH, portal cautivo e IoT, puerto serie) desde una terminal Kali simulada, con IDS que castiga el ruido, mapa de red, IRC del equipo, sniffer, tres dificultades, ranking y certificado PDF con QR. | [`▶ jugar`](https://unfantasmaenelsistema.github.io/FsocietyCTF/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/FsocietyCTF) |
 
