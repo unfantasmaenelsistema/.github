@@ -14,8 +14,8 @@ Herramientas, cursos y apps de ciberseguridad de código abierto. Rompemos siste
 
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=flat-square&labelColor=0A0A0A)
 ![License](https://img.shields.io/badge/LICENSE-MIT-00F0FF?style=flat-square&labelColor=0A0A0A)
-![Apps](https://img.shields.io/badge/GHOSTAPPS-105_GRATUITAS-B026FF?style=flat-square&labelColor=0A0A0A)
-![Online](https://img.shields.io/badge/EN_EL_NAVEGADOR-99_APPS-39FF14?style=flat-square&labelColor=0A0A0A)
+![Apps](https://img.shields.io/badge/GHOSTAPPS-106_GRATUITAS-B026FF?style=flat-square&labelColor=0A0A0A)
+![Online](https://img.shields.io/badge/EN_EL_NAVEGADOR-100_APPS-39FF14?style=flat-square&labelColor=0A0A0A)
 ![Stack](https://img.shields.io/badge/STACK-TypeScript_%7C_Python_%7C_React-FF2BD6?style=flat-square&labelColor=0A0A0A)
 
 </div>
@@ -133,6 +133,7 @@ Sin instalar nada: cada app se abre en GitHub Pages y funciona en el navegador. 
 | 🏆 **ConcursIT** | Juegos de clase para repasar informática y ciberseguridad por equipos: Trivial con tablero propio (340 preguntas en 6 categorías), Pasapalabra con seis roscos y modo duelo, y ¿Quién dijo qué? con frases de fuente comprobada. Modo proyector y pantalla completa. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/ConcursIT/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/ConcursIT) |
 | 🏁 **GhostQuiz** | Carreras de preguntas en directo: el profesor proyecta el mapa y los alumnos responden desde el móvil con un código o un QR. Cuatro recorridos, equipos, temporizador, escudos, ronda de repaso y 270 preguntas incluidas (252 de IFCT0209 e IFCT0210), o las tuyas en JSON. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/GhostQuiz/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/GhostQuiz) |
 | 🎲 **GhostTrivial** | Preguntas y respuestas de mesa en una sola pantalla: tablero circular, hasta seis jugadores o CPU y 500 preguntas de cultura general con pista y explicación. Dificultad adaptativa, cuaderno de fallos con modo repaso y mazos propios en CSV o JSON. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/GhostTrivial/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/GhostTrivial) |
+| 🏦 **CIBERPOLY** | Juego de mesa de ciberseguridad: compra infraestructura, refuérzala y resiste incidentes y auditorías. De dos a seis jugadores o CPU, 60 retos en tres niveles, guía en cada casilla y límite de rondas para clase. | [`▶ abrir`](https://unfantasmaenelsistema.github.io/CIBERPOLY/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/CIBERPOLY) |
 | 🕹️ **CyberAcademy SMR** | Aventura point & click en una oficina de soporte: 6 averías reales (latiguillo suelto, `BOOTMGR is missing`, despliegue silencioso con NSIS, proceso colgado, IP duplicada y un usuario que ha perdido su informe) que se diagnostican en una consola CMD/WinRE que responde como Windows. Rack con tester EIA/TIA-568B, teoría y test por misión del IFCT0209, insignias, expediente imprimible y versión offline en un solo HTML. | [`▶ jugar`](https://unfantasmaenelsistema.github.io/CyberAcademySMR/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/CyberAcademySMR) |
 | 🎭 **Fsociety CTF** | CTF narrativo en el navegador: seis fases de intrusión encadenadas (SQLi, FTP y SMB, clonado RFID, fuerza bruta SSH, portal cautivo e IoT, puerto serie) desde una terminal Kali simulada, con IDS que castiga el ruido, mapa de red, IRC del equipo, sniffer, tres dificultades, ranking y certificado PDF con QR. | [`▶ jugar`](https://unfantasmaenelsistema.github.io/FsocietyCTF/)<br>[`</> código`](https://github.com/unfantasmaenelsistema/FsocietyCTF) |
 
